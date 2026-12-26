@@ -1,5 +1,7 @@
 # edione-as2
 
+[![Tests](https://github.com/edione-dev/edione-as2/actions/workflows/test.yml/badge.svg)](https://github.com/edione-dev/edione-as2/actions/workflows/test.yml)
+
 The cryptography of [AS2](https://www.rfc-editor.org/rfc/rfc4130) (EDI over HTTP) in pure Rust: S/MIME signatures,
 decryption and the MIC. No OpenSSL, no network, no async runtime. Use it as a Rust library, or as a small WebAssembly
 (WASI) program from any language.
