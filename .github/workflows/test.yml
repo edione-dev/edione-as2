@@ -34,17 +34,7 @@ jobs:
           persist-credentials: false
       - run: rustup toolchain install stable --profile minimal --target wasm32-wasip1 && rustup default stable
       - run: cargo build --locked --release --target wasm32-wasip1
-      - name: The MIC of "hello"
-        run: |
-          cat > run.mjs <<'JS'
-          import { readFileSync } from "node:fs"
-          import { WASI } from "node:wasi"
-          const wasi = new WASI({ version: "preview1", args: ["edione-as2", "mic"] })
-          const module = new WebAssembly.Module(readFileSync("target/wasm32-wasip1/release/edione-as2.wasm"))
-          wasi.start(new WebAssembly.Instance(module, wasi.getImportObject()))
-          JS
-          printf hello | node run.mjs | tee out.json
-          grep -q 'LPJNul+wow4m6DsqxbninhsWHlwfp0JecwQzYpOLmCQ=' out.json
+      - run: node examples/node/demo.mjs
 
   # the oldest Rust version that Cargo.toml promises
   oldest-rust:

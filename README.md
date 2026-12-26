@@ -61,7 +61,8 @@ cargo build --release --target wasm32-wasip1    # → target/wasm32-wasip1/relea
 ```
 
 The function is the argument, the input is on stdin, the result is JSON on stdout. The top of
-[`src/main.rs`](src/main.rs) lists the inputs and outputs. It works as a normal command too:
+[`src/main.rs`](src/main.rs) lists the inputs and outputs. [`examples/node`](examples/node) shows how to use it from Node,
+with `node:wasi`. It works as a normal command too:
 
 ```sh
 $ printf 'hello' | cargo run -q -- mic
