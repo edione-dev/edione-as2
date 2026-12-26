@@ -2,7 +2,7 @@
 name = "edione-as2"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.87"
+rust-version = "1.89"
 description = "The cryptography of AS2 (RFC 4130) in pure Rust: S/MIME signatures, decryption and the MIC, as a library and a WASI program"
 license = "MIT"
 readme = "README.md"

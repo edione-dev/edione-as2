@@ -24,7 +24,7 @@ revocation of a certificate (AS2 partners exchange certificates directly).
 
 ## As a library
 
-Not on crates.io yet:
+Needs Rust 1.89 or later. Not on crates.io yet:
 
 ```toml
 [dependencies]
